@@ -1,0 +1,41 @@
+============================================================
+SOCIAL BOT SDE MODEL - SIMULATION REPORT
+============================================================
+Generated on: 2026-02-20T16:30:56
+
+FINAL STATE STATISTICS (at t=T):
+  Human population H(T): mean=0.324, std=0.142, 95% CI=[0.073, 0.565]
+  Bot population R(T): mean=0.177, std=0.084, 95% CI=[0.071, 0.309]
+  Detector strength D(T): mean=0.516, std=0.042, 95% CI=[0.445, 0.575]
+
+FIRST PASSAGE TIME ANALYSIS:
+  Human collapse (H<0.3):
+    Mean FPT: 28.83 days
+    Median FPT: 16.60 days
+    Survival probability: 89.0%
+  Bot explosion (R>0.7):
+    Mean FPT: inf days
+    Median FPT: inf days
+    Survival probability: 0.0%
+
+MODEL PARAMETERS:
+  r_H: 0.3
+  K_H: 1.0
+  alpha: 0.5
+  beta: 0.4
+  gamma: 0.2
+  r_R: 0.5
+  K_R: 0.8
+  delta: 0.3
+  mu: 0.1
+  eta: 0.8
+  epsilon: 0.6
+  zeta: 0.2
+  theta: 0.3
+  sigma_H: 0.1
+  sigma_R: 0.15
+  sigma_D: 0.05
+  rho_HR: 0.0
+  rho_HD: 0.0
+  rho_RD: 0.0
+============================================================
